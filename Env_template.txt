@@ -1,0 +1,5 @@
+OPENAI_API_KEY = "Your_OpenAI_API_Key"
+
+GEMINI_API_KEY = "Your_Gemini_API_Key"
+
+GROQ_API_KEY = "Your_Groq_API_Key"
